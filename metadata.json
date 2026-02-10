@@ -1,0 +1,8 @@
+
+{
+  "name": "IslandLink (ISDN) Distribution Portal",
+  "description": "A comprehensive logistics and distribution management system for FMCG wholesalers, featuring centralized ordering, real-time inventory, and AI-driven insights.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
